@@ -1,0 +1,121 @@
+{
+  "gym": {
+    "rows": 12048,
+    "n_peds": 381,
+    "n_frames": 1774,
+    "frame_min": 0,
+    "frame_max": 17800,
+    "global_frame_gaps": {
+      "10": 1770,
+      "40": 2,
+      "20": 1
+    },
+    "per_ped_frame_gaps": {
+      "10.0": 11667
+    },
+    "ped_step": 10,
+    "traj_len": {
+      "count": 381.0,
+      "mean": 31.6,
+      "std": 9.3,
+      "min": 1.0,
+      "25%": 25.0,
+      "50%": 30.0,
+      "75%": 37.0,
+      "max": 66.0
+    },
+    "peds_per_frame_mean": 6.79,
+    "peds_per_frame_max": 12,
+    "x_range": [
+      -6.83,
+      6.83
+    ],
+    "y_range": [
+      -14.23,
+      16.11
+    ],
+    "step_disp_mean": 0.5475,
+    "step_disp_p95": 0.6859,
+    "windows_len16": 6381,
+    "windows_len20": 4878
+  },
+  "office": {
+    "rows": 7428,
+    "n_peds": 288,
+    "n_frames": 1760,
+    "frame_min": 0,
+    "frame_max": 17750,
+    "global_frame_gaps": {
+      "10": 1751,
+      "40": 3,
+      "20": 3,
+      "30": 2
+    },
+    "per_ped_frame_gaps": {
+      "10.0": 7140
+    },
+    "ped_step": 10,
+    "traj_len": {
+      "count": 288.0,
+      "mean": 25.8,
+      "std": 10.9,
+      "min": 11.0,
+      "25%": 18.0,
+      "50%": 24.0,
+      "75%": 32.0,
+      "max": 89.0
+    },
+    "peds_per_frame_mean": 4.22,
+    "peds_per_frame_max": 10,
+    "x_range": [
+      -44.81,
+      -35.6
+    ],
+    "y_range": [
+      0.48,
+      16.53
+    ],
+    "step_disp_mean": 0.4258,
+    "step_disp_p95": 0.6598,
+    "windows_len16": 3181,
+    "windows_len20": 2274
+  },
+  "supermarket": {
+    "rows": 18073,
+    "n_peds": 590,
+    "n_frames": 2809,
+    "frame_min": 0,
+    "frame_max": 28080,
+    "global_frame_gaps": {
+      "10": 2808
+    },
+    "per_ped_frame_gaps": {
+      "10.0": 17483
+    },
+    "ped_step": 10,
+    "traj_len": {
+      "count": 590.0,
+      "mean": 30.6,
+      "std": 8.5,
+      "min": 4.0,
+      "25%": 24.0,
+      "50%": 29.0,
+      "75%": 36.0,
+      "max": 69.0
+    },
+    "peds_per_frame_mean": 6.43,
+    "peds_per_frame_max": 12,
+    "x_range": [
+      -26.29,
+      -3.05
+    ],
+    "y_range": [
+      -8.14,
+      8.4
+    ],
+    "step_disp_mean": 0.5111,
+    "step_disp_p95": 0.6924,
+    "windows_len16": 9278,
+    "windows_len20": 6950
+  }
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the THUD++ dataset."
+title: "Scene Context Matters More Than Architecture: Pedestrian Trajectory Prediction for Mobile Robots in Dynamic Indoor Environments"
+authors:
+  - family-names: Akhtar
+    given-names: Musfifa Binte
+    email: musfifa.meem97@gmail.com
+  - family-names: Alam
+    given-names: S. M. Jahangir
+    email: jahangir@baust.edu.bd
+    affiliation: "Bangladesh Army University of Science and Technology"
+repository-code: "https://github.com/Musfifa/scene-aware-trajectory-thud"
+license: MIT
+date-released: "2026-11-28"
+keywords: [trajectory prediction, mobile robots, THUD++, Transformer, scene context]
